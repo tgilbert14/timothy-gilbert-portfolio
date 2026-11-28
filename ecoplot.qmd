@@ -52,7 +52,7 @@ From field to report
 
 ```{=html}
 <div class="eco-flow">
-  <div class="eco-step"><span class="eco-num">1</span><h4>Collect</h4><p>A crew taps through samples in the field — offline, one thumb, bad lighting.</p></div>
+  <div class="eco-step"><span class="eco-num">1</span><h4>Collect</h4><p>A crew collects samples in the field, offline.</p></div>
   <div class="eco-step"><span class="eco-num">2</span><h4>Sync</h4><p>Back on signal, edits reconcile to the hosted Azure SQL database.</p></div>
   <div class="eco-step"><span class="eco-num">3</span><h4>Review</h4><p>A PI, forester or ranch manager opens the Office Portal from a desk.</p></div>
   <div class="eco-step"><span class="eco-num">4</span><h4>Report</h4><p>Export permit-ready PDFs and tidy CSVs — the deliverable, not raw data.</p></div>
