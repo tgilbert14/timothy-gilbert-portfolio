@@ -1454,3 +1454,16 @@
   paintScreen();
 })();
 </script>
+<!-- Side doors: the radio's launcher chip is parked until someone asks for it
+     (clean.css hides the idle chip). Any [data-radio-door] control opens the
+     deck through the radio's own toggle, so there is one code path. -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var door = e.target.closest && e.target.closest('[data-radio-door]');
+    if (!door) return;
+    var toggle = document.querySelector('[data-vhs-toggle]');
+    if (toggle) toggle.click();
+  });
+}());
+</script>

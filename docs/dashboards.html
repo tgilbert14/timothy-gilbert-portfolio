@@ -63,6 +63,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="revamp.css">
+<link rel="stylesheet" href="clean.css">
 <meta property="og:title" content="– Tim Gilbert">
 <meta property="og:description" content="Tim Gilbert builds field-ready data products, ecological workflows, and decision tools with R, Python, SQL, and Azure.">
 <meta property="og:image" content="https://tgilbert14.github.io/timothy-gilbert-portfolio/assets/arizona-football-size-lab-2023-2026-pinned.png">
@@ -258,16 +259,16 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./index.html#interactive-web"> 
 <span class="menu-text">Experiments</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./work.html"> 
 <span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#skills"> 
+<span class="menu-text">Skills</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./field-notes.html"> 
@@ -280,8 +281,8 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./landscape.html"> 
-<span class="menu-text">Landscape view</span></a>
+    <a class="nav-link" href="./resume.html"> 
+<span class="menu-text">Résumé</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/tgilbert14"> <i class="bi bi-github" role="img" aria-label="GitHub">
@@ -293,10 +294,6 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./resume.html"> 
-<span class="menu-text">Résumé</span></a>
-  </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="mailto:tsgilbert@arizona.edu"> <i class="bi bi-envelope" role="img" aria-label="Email Tim">
 </i> 
@@ -305,7 +302,6 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-    <a href="https://destroy.spritefusion.com/?url=tgilbert14.github.io%2Ftimothy-gilbert-portfolio%2F" rel="noreferrer" title="Destroy this website" class="quarto-navigation-tool px-1" aria-label="Destroy this portfolio in Sprite Fusion" target="_self"><i class="bi bi-bullseye"></i></a>
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
@@ -1935,6 +1931,19 @@ ul.task-list li input[type="checkbox"] {
   paintScreen();
 })();
 </script>
+<!-- Side doors: the radio's launcher chip is parked until someone asks for it
+     (clean.css hides the idle chip). Any [data-radio-door] control opens the
+     deck through the radio's own toggle, so there is one code path. -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var door = e.target.closest && e.target.closest('[data-radio-door]');
+    if (!door) return;
+    var toggle = document.querySelector('[data-vhs-toggle]');
+    if (toggle) toggle.click();
+  });
+}());
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -2349,6 +2358,19 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><span class="side-doors"><span class="side-doors__label">Side doors</span><a href="landscape.html">Landscape view</a><a href="https://destroy.spritefusion.com/?url=tgilbert14.github.io%2Ftimothy-gilbert-portfolio%2F" rel="noreferrer">Destroy this website</a><button type="button" data-radio-door="">SYNTH-FM radio</button></span></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 
