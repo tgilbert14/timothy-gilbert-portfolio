@@ -238,15 +238,15 @@ format:
         <div class="field-desk__grid" aria-hidden="true"></div>
         <div class="field-desk__deck">
           <section class="field-plate field-plate--tortoise" data-plate="tortoise" data-plate-done="Round complete. No tortoise was bothered." aria-labelledby="plate-tortoise-title">
-            <div class="field-plate__strip" aria-hidden="true"><span>Start here</span><span class="is-current">Action center</span><span>Register</span><span>Map</span><span>Outcomes</span><span>Data &amp; methods</span></div>
+            <div class="field-plate__strip" aria-hidden="true"><span class="is-current">Action center</span><span>Animals</span><span>Movement</span><span>Data &amp; methods</span></div>
             <header class="field-plate__head">
               <img src="assets/creative/hub-plate-tortoise.webp" alt="" width="220" height="332" loading="lazy" decoding="async">
-              <div><small>Workspace 01 · Santa Rita</small><h4 id="plate-tortoise-title">Tortoise</h4><p data-plate-headline>24 of 24 tracked animals are on this round’s list.</p></div>
+              <div><small>Workspace 01 · Santa Rita</small><h4 id="plate-tortoise-title">Tortoise</h4><p data-plate-headline>18 of 24 tracked animals are on this round’s list.</p></div>
             </header>
-            <ul class="field-plate__queue" aria-label="Tortoise action center, demo queue">
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-04 · Signal lost</span><b>12 days</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-11 · Health follow-up</span><b>due</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-19 · Assessment due</span><b>overdue</b></button></li>
+            <ul class="field-plate__queue" aria-label="Tortoise action center, demo list">
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-015 · Health follow-up</span><b>due</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-028 · Assessment due</span><b>overdue</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>SR-033 · Lost contact</span><b>2.3 yr</b></button></li>
             </ul>
             <footer class="field-plate__foot">
               <span class="field-plate__count" data-queue-count aria-live="polite">3 open</span>
@@ -254,15 +254,15 @@ format:
             </footer>
           </section>
           <section class="field-plate field-plate--invasive" data-plate="invasive" data-plate-done="Round complete. The buffelgrass is imaginary anyway." aria-labelledby="plate-invasive-title">
-            <div class="field-plate__strip" aria-hidden="true"><span>Start here</span><span class="is-current">Action center</span><span>Register</span><span>Map</span><span>Outcomes</span><span>Data &amp; methods</span></div>
+            <div class="field-plate__strip" aria-hidden="true"><span class="is-current">Patches</span><span>Plants and removals</span><span>More tools</span></div>
             <header class="field-plate__head">
               <img src="assets/creative/hub-plate-invasive.webp" alt="" width="220" height="332" loading="lazy" decoding="async">
-              <div><small>Workspace 02 · Santa Rita</small><h4 id="plate-invasive-title">Invasive plants</h4><p data-plate-headline>246 of 520 patches are on the candidate list.</p></div>
+              <div><small>Workspace 02 · Santa Rita</small><h4 id="plate-invasive-title">Invasive plants</h4><p data-plate-headline>290 of 520 patches have a flag.</p></div>
             </header>
-            <ul class="field-plate__queue" aria-label="Invasive plants action center, demo queue">
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Patch 118 · Cleared, recheck overdue</span><b>68 more</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Patch 207 · Past the ceiling</span><b>76</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Patch 331 · Never visited</span><b>102</b></button></li>
+            <ul class="field-plate__queue" aria-label="Invasive plants patches, demo list">
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>IP-156 · Buffelgrass</span><b>no visit</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>IP-099 · Fountain grass</span><b>boundary</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>IP-321 · Lehmann lovegrass</span><b>name list</b></button></li>
             </ul>
             <footer class="field-plate__foot">
               <span class="field-plate__count" data-queue-count aria-live="polite">3 open</span>
@@ -270,15 +270,15 @@ format:
             </footer>
           </section>
           <section class="field-plate field-plate--restoration" data-plate="restoration" data-plate-done="Round complete. Every pretend sapling accounted for." aria-labelledby="plate-restoration-title">
-            <div class="field-plate__strip" aria-hidden="true"><span>Start here</span><span class="is-current">Action center</span><span>Register</span><span>Map</span><span>Outcomes</span><span>Data &amp; methods</span></div>
+            <div class="field-plate__strip" aria-hidden="true"><span class="is-current">Planting sites</span><span>Survival</span><span>More tools</span></div>
             <header class="field-plate__head">
               <img src="assets/creative/hub-plate-restoration.webp" alt="" width="220" height="332" loading="lazy" decoding="async">
-              <div><small>Workspace 03 · Santa Rita</small><h4 id="plate-restoration-title">Restoration</h4><p data-plate-headline>10 of 20 planting sites have a reason for a visit.</p></div>
+              <div><small>Workspace 03 · Santa Rita</small><h4 id="plate-restoration-title">Restoration</h4><p data-plate-headline>10 of 22 planting sites have a reminder.</p></div>
             </header>
-            <ul class="field-plate__queue" aria-label="Restoration action center, demo queue">
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Site 03 · Never visited</span><b>4 sites</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Site 12 · Dead, then alive</span><b>verify</b></button></li>
-              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>Site 17 · Past the 353-day bar</span><b>overdue</b></button></li>
+            <ul class="field-plate__queue" aria-label="Restoration planting sites, demo list">
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>RS-011 · Never visited</span><b>39 plants</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>RS-007 · Dead, then alive</span><b>24 plants</b></button></li>
+              <li><button type="button" aria-pressed="false" data-queue-item><i aria-hidden="true"></i><span>RS-018 · Dead, then alive</span><b>8 plants</b></button></li>
             </ul>
             <footer class="field-plate__foot">
               <span class="field-plate__count" data-queue-count aria-live="polite">3 open</span>
@@ -300,9 +300,9 @@ format:
         <span class="field-desk__stamp" aria-hidden="true"><b>DEMO</b><span>generated<br>records</span></span>
       </div>
       <div class="demo-hub-band__copy">
-        <p class="signal-label"><span></span> All four, running at once</p>
+        <p class="signal-label"><span></span> Three workspaces, one hub</p>
         <h3 id="demo-hub-title">A demo hub for three conservation programs, built on generated data.</h3>
-        <p>A Shiny demo hub with tortoise, invasive plant, and restoration workspaces, built on generated records so you can poke at everything. Tortoise opens on an action center, with animals, movement, and data &amp; methods behind it. Invasive plants and restoration each open on a list you can filter, map, and print, with a results page and more tools behind it. Every figure comes with its data, a download, and the R code that made it. The desk on the left is a working miniature: pick a workspace and clear its queue.</p>
+        <p>A Shiny demo hub with tortoise, invasive plant, and restoration workspaces, built on generated records so you can poke at everything. Tortoise opens on an action center, with animals, movement, and data &amp; methods behind it. Invasive plants and restoration each open on a list you can filter, map, and print, with a results page and more tools behind it. Every figure comes with its data, a download, and the R code that made it. The desk on the left is a working miniature: pick a workspace and work through its list.</p>
         <div class="field-desk__tabs" role="group" aria-label="Pick a workspace">
           <button type="button" class="field-desk__tab is-active" aria-pressed="true" data-desk-tab="tortoise"><i aria-hidden="true"></i>Tortoise</button>
           <button type="button" class="field-desk__tab" aria-pressed="false" data-desk-tab="invasive"><i aria-hidden="true"></i>Invasive plants</button>
