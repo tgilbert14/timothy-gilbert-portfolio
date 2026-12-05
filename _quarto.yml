@@ -65,5 +65,6 @@ format:
       - styles.css
       - revamp.css
       - clean.css
+      - bold.css
     toc: true
     include-after-body: _foot.html
