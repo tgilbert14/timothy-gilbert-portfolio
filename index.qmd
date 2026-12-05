@@ -46,6 +46,9 @@ format:
     <div class="bold-rail__more">
       <a href="work.qmd">Projects</a><a href="field-notes.qmd">Field Notes</a><a href="about.qmd">About</a><a href="resume.qmd">Résumé</a>
     </div>
+    <div class="bold-rail__more bold-rail__more--out">
+      <a href="https://desertdatalabs.com/" target="_blank" rel="noopener">Desert Data Labs <span aria-hidden="true">↗</span></a><a href="https://tgilbert14.github.io/" target="_blank" rel="noopener">GIS portfolio <span aria-hidden="true">↗</span></a>
+    </div>
     <div class="bold-rail__foot">
       <a href="https://github.com/tgilbert14" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
       <a href="https://www.linkedin.com/in/tgilbert14" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
@@ -83,7 +86,7 @@ format:
       <button type="button" class="is-active" aria-pressed="true" data-filter="all">All <b>9</b></button>
       <button type="button" aria-pressed="false" data-filter="apps">Apps + systems <b>4</b></button>
       <button type="button" aria-pressed="false" data-filter="web">Interactive web <b>5</b></button>
-      <button type="button" aria-pressed="false" data-filter="open">Repo <b>6</b></button>
+      <button type="button" aria-pressed="false" data-filter="open"><i class="bi bi-github" aria-hidden="true"></i> Repo <b>6</b></button>
       <p class="visually-hidden" aria-live="polite" data-filter-live></p>
     </div>
   <div class="bold-group" id="apps-and-systems" data-group="apps">

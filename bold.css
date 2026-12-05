@@ -365,3 +365,84 @@
 .portfolio-home--bold .bold-hero .signal-label { display: none; }
 .portfolio-home--bold .bold-group { scroll-margin-top: 8.5rem; }
 @media (min-width: 1180px) { .portfolio-home--bold .bold-group { scroll-margin-top: 4rem; } }
+
+/* ---------- Polish pass ---------- */
+
+/* Filter bar: full-bleed strip with a hairline, not a floating box. */
+.bold-filter {
+  margin: 0.4rem 0 0;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rv-line);
+  --bold-bar: color-mix(in srgb, var(--rv-bg) 92%, transparent);
+  background: var(--bold-bar);
+}
+body.quarto-light .bold-filter { --bold-bar: color-mix(in srgb, #fdf3ea 94%, transparent); }
+body.quarto-light .bold-filter button.is-active { color: #fff; background: #0f7f78; border-color: #0f7f78; }
+body.quarto-light .bold-filter button.is-active b { color: rgba(255, 255, 255, 0.8); }
+.bold-filter button .bi { font-size: 0.9rem; }
+
+/* Receipts: keep the big number clear of the cell edge at every width. */
+.portfolio-home--bold .bold-stats { border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+.portfolio-home--bold .bold-stats article { padding: 0.1rem 0.8rem 0.1rem 1rem; }
+.portfolio-home--bold .bold-stats strong { font-size: clamp(1.5rem, 2.3vw, 2.2rem); letter-spacing: -0.04em; white-space: nowrap; }
+
+/* Rail links: comfortable targets, and the two outside doors. */
+.bold-rail__more a { display: inline-flex; align-items: center; min-height: 2rem; }
+.bold-rail__more--out { margin-top: 0.5rem !important; padding-top: 0.5rem !important; border-top: 0 !important; }
+.bold-rail__more--out a { color: var(--rv-mint) !important; font-weight: 600; gap: 0.3rem; }
+
+.portfolio-home--bold .bold-hero h1 { max-width: none; font-size: clamp(2.7rem, 6vw, 5.9rem); text-wrap: balance; }
+.portfolio-home--bold .bold-hero .portfolio-hero__lede { font-size: clamp(1rem, 1.25vw, 1.16rem); }
+
+@media (min-width: 1180px) {
+  body:has(.portfolio-home--bold) main.content { padding-top: 0 !important; margin-top: 0 !important; }
+  .bold-rail { padding-top: 1.9rem; }
+  .bold-rail__more a { min-height: 1.75rem; }
+}
+
+/* Laptop widths: a slimmer rail and full-width app cards so nothing is cramped. */
+@media (min-width: 1180px) and (max-width: 1419px) {
+  .portfolio-home--bold { --bold-rail: 236px; gap: 2.2rem; width: min(1480px, calc(100% - 3rem)); }
+  .portfolio-home--bold .app-grid { grid-template-columns: 1fr; }
+  .portfolio-home--bold .app-card { min-height: 300px; grid-template-columns: minmax(240px, 0.7fr) minmax(0, 1.3fr); }
+  .bold-rail { padding-right: 1.2rem; }
+  .bold-rail__role { font-size: 0.8rem; }
+}
+
+@media (max-width: 1179px) {
+  .bold-filter {
+    top: var(--bold-sticky, 4.1rem);
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    top: calc(var(--bold-sticky, 4.1rem) + 0.5rem);
+    padding: 0.35rem;
+    border: 1px solid var(--rv-line-strong);
+    border-radius: 999px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  }
+  .bold-filter button { border-color: transparent; }
+  .bold-filter::-webkit-scrollbar { display: none; }
+  .bold-filter button { flex: none; }
+}
+@media (max-width: 560px) {
+  .bold-filter button { min-height: 2.6rem; }
+  .portfolio-home--bold .bold-stats article { padding: 0.1rem 0.5rem 0.1rem 0.7rem; }
+  .portfolio-home--bold .bold-stats article:first-child { padding-left: 0; border-left: 0; }
+  .bold-work__head { padding-bottom: 1.2rem; }
+}
+
+@media (min-width: 1180px) {
+  .bold-rail > * { flex: none; }
+  .bold-rail__foot { margin-top: auto; }
+}
+@media (min-width: 1180px) and (max-height: 840px) {
+  .bold-rail { padding-top: 1.3rem; padding-bottom: 0.9rem; }
+  .bold-rail .bold-rail__portrait { width: 92px; }
+  .bold-rail__id { margin-top: 0.8rem; }
+  .bold-rail__name { font-size: 1.45rem; }
+  .bold-rail__nav { margin-top: 1rem; padding-top: 0.8rem; }
+  .bold-rail__nav a { padding-block: 0.34rem; }
+  .bold-rail__more { margin-top: 0.8rem; padding-top: 0.8rem; }
+  .bold-rail__foot { padding-top: 0.6rem; }
+}
