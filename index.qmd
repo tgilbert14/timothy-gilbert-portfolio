@@ -11,24 +11,9 @@ format:
 ---
 
 ```{=html}
-<div class="portfolio-home portfolio-home--wild portfolio-home--clean">
-  <section class="portfolio-hero portfolio-hero--wild" aria-labelledby="hero-title" data-wild-hero>
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="portfolio-hero__copy">
-      <p class="signal-label"><span></span> Tim Gilbert / Tucson, Arizona</p>
-      <h1 id="hero-title">Apps for ecologists, sports fans &amp; <em>nerds.</em></h1>
-      <p class="portfolio-hero__lede">I’m an ecologist and data scientist who builds R Shiny apps, databases, scrapers, offline field tools, and interactive browser experiences. I like making complicated things easier to use, and a lot more fun. Projects built with assistance from Claude (Anthropic) and Codex (OpenAI).</p>
-      <div class="portfolio-actions">
-        <a class="tg-btn tg-btn-primary" href="#interactive-web">Start with the fun stuff <span aria-hidden="true">↓</span></a>
-        <a class="tg-btn tg-btn-ghost" href="#apps-and-systems">Apps &amp; systems</a>
-        <a class="tg-btn tg-btn-ghost" href="#skills">Skills</a>
-      </div>
-      <div class="hero-signoff">
-        <span>Ecologist</span><i aria-hidden="true">+</i><span>Data scientist</span><i aria-hidden="true">+</i><span>Builder of odd little worlds</span>
-      </div>
-    </div>
-
-    <div class="hero-self-portrait" data-tilt-card data-portrait-morph>
+<div class="portfolio-home portfolio-home--wild portfolio-home--clean portfolio-home--bold">
+  <div class="bold-rail" data-bold-rail>
+    <div class="hero-self-portrait bold-rail__portrait" data-tilt-card data-portrait-morph>
       <p class="portrait-kicker"><span></span> Field identification / TG-14</p>
       <div class="hero-self-portrait__frame">
         <img class="portrait-real" src="assets/tim_gc.jpg" alt="Tim Gilbert overlooking the Grand Canyon" fetchpriority="high">
@@ -46,76 +31,67 @@ format:
       <span class="portrait-chip portrait-chip--sql" aria-hidden="true">SQL</span>
       <span class="portrait-chip portrait-chip--field" aria-hidden="true">FIELD</span>
     </div>
-  </section>
-
-  <section class="portfolio-section interactive-web" id="interactive-web">
-    <div class="section-heading reveal">
-      <div><p class="signal-label"><span></span> Interactive web</p><h2>Interactive web field experiences.</h2></div>
-      <p>Explore ecological records and a paired storm model. Keep going for a Tucson Saturday, a mountain road, and a dead spaceship.</p>
+    <div class="bold-rail__id">
+      <p class="bold-rail__name">Tim Gilbert</p>
+      <p class="bold-rail__role"><span>Ecologist</span><i aria-hidden="true">+</i><span>Data scientist</span><i aria-hidden="true">+</i><span>Builder of odd little worlds</span></p>
+      <p class="bold-rail__place">Tucson, Arizona</p>
     </div>
-    <div class="pcard-grid">
-      <article class="pcard reveal" data-reactive-card>
-        <a class="pcard__media" href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/living-xray-runtime-20261002-r1.webp" alt="Living X-Ray separates a Santa Rita plot into modeled plants, canopy, aerial imagery, and measured terrain" width="1280" height="651" loading="lazy" decoding="async"><span>Field records</span></a>
-        <div class="pcard__body">
-          <h3><a href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener">Living X-Ray</a></h3>
-          <p class="pcard__line">Peel back a Santa Rita research plot: native NEON terrain, aerial and canopy layers, and 179 tagged plant records. Select a plant to inspect its source measurements and model defaults.</p>
-          <ul class="tech-list"><li>Measured terrain</li><li>Modeled plants</li><li>Source receipts</li></ul>
-          <div class="pcard__actions"><a class="pbtn" href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener" aria-label="Explore the plot: Living X-Ray">Explore the plot <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </article>
-      <article class="pcard reveal" data-reactive-card>
-        <a class="pcard__media" href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/two-futures-runtime-20261002-r1.webp" alt="Two Futures shows the same Storm Table terrain and storm in two views, with one basin added in B" width="1280" height="581" loading="lazy" decoding="async"><span>Paired model</span></a>
-        <div class="pcard__body">
-          <h3><a href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener">Two Futures</a></h3>
-          <p class="pcard__line">What changes when you dig one basin? Run two copies of the actual Storm Table model on one clock, inspect the first sustained difference, and save the paired view, ledgers, and recipe.</p><p class="pcard__note">Time-compressed, uncalibrated exhibit. Not a site forecast.</p>
-          <ul class="tech-list"><li>Storm Table model</li><li>Paired runs</li><li>Saved ledgers</li></ul>
-          <div class="pcard__actions"><a class="pbtn" href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener" aria-label="Compare the storm: Two Futures">Compare the storm <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </article>
-      <article class="pcard reveal" data-reactive-card>
-        <a class="pcard__media" href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/long-saturday.webp" alt="Tucson stadium glowing at night" loading="lazy" decoding="async"><span>Scroll + sound</span></a>
-        <div class="pcard__body">
-          <h3><a href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener">The Long Saturday</a></h3>
-          <p class="pcard__line">One desert day, from first light to kickoff.</p>
-          <ul class="tech-list"><li>Film scrubbing</li><li>Field-recorded soundscape</li><li>Four scroll movements</li></ul>
-          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener" aria-label="Enter the story: The Long Saturday">Enter the story <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/old-pueblo" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
-        </div>
-      </article>
-      <article class="pcard reveal" data-reactive-card>
-        <a class="pcard__media" href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/27-miles.jpg" alt="27 Miles to Canada, Mount Lemmon interactive ascent" loading="lazy" decoding="async"><span>Procedural Canvas</span></a>
-        <div class="pcard__body">
-          <h3><a href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener">27 Miles to Canada</a></h3>
-          <p class="pcard__line">Drive from saguaros to snow in twenty-seven miles.</p>
-          <ul class="tech-list"><li>Six biotic communities</li><li>Elevation model</li><li>Live climate shift</li></ul>
-          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener" aria-label="Start the climb: 27 Miles to Canada">Start the climb <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/ddl-27-miles" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
-        </div>
-      </article>
-      <article class="pcard reveal" data-reactive-card>
-        <a class="pcard__media" href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/orrery.jpg" alt="The Orrery procedural solar system" loading="lazy" decoding="async"><span>Procedural world</span></a>
-        <div class="pcard__body">
-          <h3><a href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener">The Orrery</a></h3>
-          <p class="pcard__line">Eleven worlds keep time around one dead ship.</p>
-          <ul class="tech-list"><li>Canvas-baked planets</li><li>Generative score</li><li>Shuttle flight</li></ul>
-          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener" aria-label="Choose a world: The Orrery">Choose a world <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/ddl-orrery" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
-        </div>
-      </article>
-      <section class="pcard pcard--doors reveal" aria-labelledby="side-doors-title">
-        <div class="pcard__body">
-          <p class="signal-label"><span></span> Side doors</p>
-          <h3 id="side-doors-title">Three other ways in.</h3>
-          <ul class="door-list">
-            <li><a href="landscape.html"><b>Landscape view</b><span>This site as a 3D map of the Tucson basin.</span><i aria-hidden="true">→</i></a></li>
-            <li><a href="https://destroy.spritefusion.com/?url=tgilbert14.github.io%2Ftimothy-gilbert-portfolio%2F" target="_self" rel="noreferrer"><b>Destroy this website</b><span>Take a shot at a copy of this page. A game by Hugo Duprez / Sprite Fusion.</span><i aria-hidden="true">→</i></a></li>
-            <li><button type="button" data-radio-door><b>SYNTH-FM radio</b><span>Four synthesized stations. Silent until you tune in.</span><i aria-hidden="true">→</i></button></li>
-          </ul>
-        </div>
-      </section>
+    <nav class="bold-rail__nav" aria-label="On this page">
+      <a href="#work" data-spy="work"><small>01</small>Work</a>
+      <a href="#demo-desk" data-spy="demo-desk"><small>02</small>Demo hub</a>
+      <a href="#skills" data-spy="skills"><small>03</small>Skills</a>
+      <a href="#before-the-data" data-spy="before-the-data"><small>04</small>Before the data</a>
+      <a href="#contact" data-spy="contact"><small>05</small>Contact</a>
+    </nav>
+    <div class="bold-rail__more">
+      <a href="work.qmd">Projects</a><a href="field-notes.qmd">Field Notes</a><a href="about.qmd">About</a><a href="resume.qmd">Résumé</a>
+    </div>
+    <div class="bold-rail__more bold-rail__more--out">
+      <a href="https://desertdatalabs.com/" target="_blank" rel="noopener">Desert Data Labs <span aria-hidden="true">↗</span></a><a href="https://tgilbert14.github.io/" target="_blank" rel="noopener">GIS portfolio <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="bold-rail__foot">
+      <a href="https://github.com/tgilbert14" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/in/tgilbert14" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+      <a href="mailto:tsgilbert@arizona.edu" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+      <button type="button" data-bold-theme aria-label="Toggle light and dark theme"><i class="bi bi-circle-half" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <div class="bold-main">
+  <section class="portfolio-hero portfolio-hero--wild bold-hero" aria-labelledby="hero-title" data-wild-hero>
+    <div class="portfolio-hero__copy">
+      <p class="signal-label"><span></span> Tim Gilbert / Tucson, Arizona</p>
+      <h1 id="hero-title">Apps for ecologists, sports fans &amp; <em>nerds.</em></h1>
+      <p class="portfolio-hero__lede">I’m an ecologist and data scientist who builds R Shiny apps, databases, scrapers, offline field tools, and interactive browser experiences. I like making complicated things easier to use, and a lot more fun. Projects built with assistance from Claude (Anthropic) and Codex (OpenAI).</p>
+      <div class="portfolio-actions">
+        <a class="tg-btn tg-btn-primary" href="#interactive-web" data-filter-go="web">Start with the fun stuff <span aria-hidden="true">↓</span></a>
+        <a class="tg-btn tg-btn-ghost" href="#apps-and-systems" data-filter-go="apps">Apps &amp; systems</a>
+        <a class="tg-btn tg-btn-ghost" href="#skills">Skills</a>
+      </div>
     </div>
   </section>
 
-  <section class="portfolio-section apps-section" id="apps-and-systems">
+  <section class="portfolio-section bold-work" id="work" aria-labelledby="proof-title">
+    <div class="bold-work__head reveal">
+      <div>
+        <p class="signal-label"><span></span> A few receipts</p>
+        <h2 id="proof-title">Real projects. Real records.</h2>
+      </div>
+      <div class="proof-ledger__grid bold-stats">
+      <article data-reactive-card><strong data-count-to="178" data-count-suffix="k+">178k+</strong><span>Capture records traced to individual animals</span></article>
+      <article data-reactive-card><strong data-count-to="46">46</strong><span>NEON field sites in one tracker</span></article>
+      <article data-reactive-card><strong data-count-to="3">3</strong><span>Movie worlds explored through USDA plant records</span></article>
+    </div>
+    </div>
+    <div class="bold-filter" role="group" aria-label="Filter projects" data-bold-filter>
+      <button type="button" class="is-active" aria-pressed="true" data-filter="all">All <b>9</b></button>
+      <button type="button" aria-pressed="false" data-filter="apps">Apps + systems <b>4</b></button>
+      <button type="button" aria-pressed="false" data-filter="web">Interactive web <b>5</b></button>
+      <button type="button" aria-pressed="false" data-filter="open"><i class="bi bi-github" aria-hidden="true"></i> Repo <b>6</b></button>
+      <p class="visually-hidden" aria-live="polite" data-filter-live></p>
+    </div>
+  <div class="bold-group" id="apps-and-systems" data-group="apps">
     <div class="section-heading reveal">
-      <div><p class="signal-label"><span></span> Apps + systems</p><h2>Field tools and data products.</h2></div>
+      <div><p class="signal-label"><span></span> Apps + systems</p><h3 class="bold-group__title">Field tools and data products.</h3></div>
       <p>Offline collection, roster analysis, capture histories, and plant-family comparisons.</p>
     </div>
 
@@ -132,7 +108,7 @@ format:
         <div class="app-card__copy"><h3>EcoPlot Mobile</h3><p>Crews collect vegetation data offline, and it syncs to the office for review and reports once they're back in range.</p><ul class="tech-list"><li>PWA</li><li>Azure SQL</li><li>Offline sync</li></ul><div class="pcard__actions"><a class="pbtn" href="https://app.desertdatacollection.com/" target="_blank" rel="noopener">Live app <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="ecoplot.qmd">Case study <span aria-hidden="true">→</span></a></div></div>
       </article>
 
-      <article class="app-card reveal" data-reactive-card>
+      <article data-open="1" class="app-card reveal" data-reactive-card>
         <div class="app-card__image app-card__image--girth" data-matchup>
           <div class="girth-field" aria-hidden="true"></div>
           <div class="girth-board" aria-hidden="true" data-matchup-board></div>
@@ -149,7 +125,7 @@ format:
         <div class="app-card__copy"><h3>Power-4 Girth Index</h3><p>Compare how all 67 ACC, Big Ten, Big 12, and SEC programs build football and basketball rosters: body maps, position profiles, where the high-school talent actually comes from, and whether recruiting strength turns into wins. Yes, the name is intentional.</p><ul class="tech-list"><li>R Shiny</li><li>Live data</li><li>Power-4 matchups</li></ul><div class="pcard__actions"><a class="pbtn" href="https://girthindex.desertdatalab.com/" target="_blank" rel="noopener" aria-label="Open app: Power-4 Girth Index">Open app <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/arizona-basketball-talent" target="_blank" rel="noopener" aria-label="Repo: Power-4 Girth Index"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div></div>
       </article>
 
-      <article class="app-card reveal" data-reactive-card>
+      <article data-open="1" class="app-card reveal" data-reactive-card>
         <div class="app-card__image app-card__image--traps" data-trapline>
           <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tg-mouse-mark" viewBox="0 0 32 20"><path d="M3 15c-2-1-2-4 0-5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><ellipse cx="15" cy="12" rx="9" ry="6" fill="currentColor"/><circle cx="24" cy="10" r="4.6" fill="currentColor"/><circle cx="22.5" cy="5.5" r="2.4" fill="currentColor"/><circle cx="26.4" cy="9.4" r="0.9" fill="#07111c"/><path d="M28 11.5l3-.6" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></symbol></svg>
           <img class="trapline-map" src="assets/mam0.png" alt="NEON Small Mammal Tracker national map" loading="lazy">
@@ -174,7 +150,7 @@ format:
         <div class="app-card__copy"><h3>Small Mammal Tracker</h3><p>National trapping records turned into animal histories, home ranges, diversity profiles, and a Hall of Fame for the most-caught animals.</p><ul class="tech-list"><li>R</li><li>Mapping</li><li>Ecological stats</li></ul><div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/NEON-Small-Mammal-Tracker-App/" target="_blank" rel="noopener" aria-label="Open app: Small Mammal Tracker">Open app <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/NEON-Small-Mammal-Tracker-App" target="_blank" rel="noopener" aria-label="Repo: Small Mammal Tracker"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div></div>
       </article>
 
-      <article class="app-card reveal" data-reactive-card>
+      <article data-open="1" class="app-card reveal" data-reactive-card>
         <div class="app-card__image app-card__image--lens" data-lens data-world="arrakis">
           <img class="lens-art" src="assets/creative/plants-lens.webp" alt="Botanical illustration from Plants in Movies" width="1100" height="733" loading="lazy" decoding="async">
           <div class="lens-glass" aria-hidden="true" data-lens-glass></div>
@@ -188,7 +164,75 @@ format:
         <div class="app-card__copy"><h3>Plants in Movies</h3><p>Explore Arrakis, Middle-earth and Isla Nublar through real plant records. Compare states, look closer with a specimen lens, and save your finds in a field notebook.</p><ul class="tech-list"><li>R Shiny</li><li>USDA data</li><li>Field notebook</li></ul><div class="pcard__actions"><a class="pbtn" href="https://019ecc91-3c6c-bee2-f824-0ea23fc60ac6.share.connect.posit.cloud/" target="_blank" rel="noopener" aria-label="Open app: Plants in Movies">Open app <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/PlantsInMovies" target="_blank" rel="noopener" aria-label="Repo: Plants in Movies"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div></div>
       </article>
     </div>
+    </div>
+  <div class="bold-group" id="interactive-web" data-group="web">
+    <div class="section-heading reveal">
+      <div><p class="signal-label"><span></span> Interactive web</p><h3 class="bold-group__title">Interactive web field experiences.</h3></div>
+      <p>Explore ecological records and a paired storm model. Keep going for a Tucson Saturday, a mountain road, and a dead spaceship.</p>
+    </div>
+    <div class="pcard-grid">
+      <article class="pcard reveal" data-reactive-card>
+        <a class="pcard__media" href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/living-xray-runtime-20261002-r1.webp" alt="Living X-Ray separates a Santa Rita plot into modeled plants, canopy, aerial imagery, and measured terrain" width="1280" height="651" loading="lazy" decoding="async"><span>Field records</span></a>
+        <div class="pcard__body">
+          <h3><a href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener">Living X-Ray</a></h3>
+          <p class="pcard__line">Peel back a Santa Rita research plot: native NEON terrain, aerial and canopy layers, and 179 tagged plant records. Select a plant to inspect its source measurements and model defaults.</p>
+          <ul class="tech-list"><li>Measured terrain</li><li>Modeled plants</li><li>Source receipts</li></ul>
+          <div class="pcard__actions"><a class="pbtn" href="https://desertdatalabs.com/experiences/living-x-ray/" target="_blank" rel="noopener" aria-label="Explore the plot: Living X-Ray">Explore the plot <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="pcard reveal" data-reactive-card>
+        <a class="pcard__media" href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/two-futures-runtime-20261002-r1.webp" alt="Two Futures shows the same Storm Table terrain and storm in two views, with one basin added in B" width="1280" height="581" loading="lazy" decoding="async"><span>Paired model</span></a>
+        <div class="pcard__body">
+          <h3><a href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener">Two Futures</a></h3>
+          <p class="pcard__line">What changes when you dig one basin? Run two copies of the actual Storm Table model on one clock, inspect the first sustained difference, and save the paired view, ledgers, and recipe.</p><p class="pcard__note">Time-compressed, uncalibrated exhibit. Not a site forecast.</p>
+          <ul class="tech-list"><li>Storm Table model</li><li>Paired runs</li><li>Saved ledgers</li></ul>
+          <div class="pcard__actions"><a class="pbtn" href="https://desertdatalabs.com/experiences/two-futures/" target="_blank" rel="noopener" aria-label="Compare the storm: Two Futures">Compare the storm <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article data-open="1" class="pcard reveal" data-reactive-card>
+        <a class="pcard__media" href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/long-saturday.webp" alt="Tucson stadium glowing at night" loading="lazy" decoding="async"><span>Scroll + sound</span></a>
+        <div class="pcard__body">
+          <h3><a href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener">The Long Saturday</a></h3>
+          <p class="pcard__line">One desert day, from first light to kickoff.</p>
+          <ul class="tech-list"><li>Film scrubbing</li><li>Field-recorded soundscape</li><li>Four scroll movements</li></ul>
+          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/old-pueblo/" target="_blank" rel="noopener" aria-label="Enter the story: The Long Saturday">Enter the story <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/old-pueblo" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
+        </div>
+      </article>
+      <article data-open="1" class="pcard reveal" data-reactive-card>
+        <a class="pcard__media" href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/27-miles.jpg" alt="27 Miles to Canada, Mount Lemmon interactive ascent" loading="lazy" decoding="async"><span>Procedural Canvas</span></a>
+        <div class="pcard__body">
+          <h3><a href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener">27 Miles to Canada</a></h3>
+          <p class="pcard__line">Drive from saguaros to snow in twenty-seven miles.</p>
+          <ul class="tech-list"><li>Six biotic communities</li><li>Elevation model</li><li>Live climate shift</li></ul>
+          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/ddl-27-miles/" target="_blank" rel="noopener" aria-label="Start the climb: 27 Miles to Canada">Start the climb <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/ddl-27-miles" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
+        </div>
+      </article>
+      <article data-open="1" class="pcard reveal" data-reactive-card>
+        <a class="pcard__media" href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/creative/orrery.jpg" alt="The Orrery procedural solar system" loading="lazy" decoding="async"><span>Procedural world</span></a>
+        <div class="pcard__body">
+          <h3><a href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener">The Orrery</a></h3>
+          <p class="pcard__line">Eleven worlds keep time around one dead ship.</p>
+          <ul class="tech-list"><li>Canvas-baked planets</li><li>Generative score</li><li>Shuttle flight</li></ul>
+          <div class="pcard__actions"><a class="pbtn" href="https://tgilbert14.github.io/ddl-orrery/" target="_blank" rel="noopener" aria-label="Choose a world: The Orrery">Choose a world <span aria-hidden="true">↗</span></a><a class="pbtn pbtn--ghost" href="https://github.com/tgilbert14/ddl-orrery" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Repo</a></div>
+        </div>
+      </article>
+      <section class="pcard pcard--doors reveal" aria-labelledby="side-doors-title">
+        <div class="pcard__body">
+          <p class="signal-label"><span></span> Side doors</p>
+          <h3 id="side-doors-title">Three other ways in.</h3>
+          <ul class="door-list">
+            <li><a href="landscape.html"><b>Landscape view</b><span>This site as a 3D map of the Tucson basin.</span><i aria-hidden="true">→</i></a></li>
+            <li><a href="https://destroy.spritefusion.com/?url=tgilbert14.github.io%2Ftimothy-gilbert-portfolio%2F" target="_self" rel="noreferrer"><b>Destroy this website</b><span>Take a shot at a copy of this page. A game by Hugo Duprez / Sprite Fusion.</span><i aria-hidden="true">→</i></a></li>
+            <li><button type="button" data-radio-door><b>SYNTH-FM radio</b><span>Four synthesized stations. Silent until you tune in.</span><i aria-hidden="true">→</i></button></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+    <div class="section-end-link reveal"><a href="work.qmd">Everything else I’ve built <span aria-hidden="true">→</span></a></div>
+  </section>
 
+  <section class="portfolio-section bold-demo" id="demo-desk">
     <article class="demo-hub-band demo-hub-band--desk reveal" data-reactive-card data-field-desk aria-labelledby="demo-hub-title">
       <div class="field-desk">
         <div class="field-desk__grid" aria-hidden="true"></div>
@@ -271,20 +315,6 @@ format:
         <small>Generated records · Santa Rita Experimental Range · R Shiny · Leaflet · Azure Container Apps</small>
       </div>
     </article>
-
-    <div class="section-end-link reveal"><a href="work.qmd">Everything else I’ve built <span aria-hidden="true">→</span></a></div>
-  </section>
-
-  <section class="portfolio-section proof-ledger reveal" aria-labelledby="proof-title">
-    <div class="proof-ledger__head">
-      <p class="signal-label"><span></span> A few receipts</p>
-      <h2 id="proof-title">Real projects. Real records.</h2>
-    </div>
-    <div class="proof-ledger__grid">
-      <article data-reactive-card><strong data-count-to="178" data-count-suffix="k+">178k+</strong><span>Capture records traced to individual animals</span></article>
-      <article data-reactive-card><strong data-count-to="46">46</strong><span>NEON field sites in one tracker</span></article>
-      <article data-reactive-card><strong data-count-to="3">3</strong><span>Movie worlds explored through USDA plant records</span></article>
-    </div>
   </section>
 
   <section class="portfolio-section capabilities-section" id="skills">
@@ -302,7 +332,7 @@ format:
     </div>
   </section>
 
-  <section class="field-story field-story--wild reveal">
+  <section id="before-the-data" class="field-story field-story--wild reveal">
     <div class="field-story__image"><img src="assets/photos/field-rangeland-walk.jpg" alt="Rangeland fieldwork in the American Southwest" loading="lazy"></div>
     <div class="field-story__copy">
       <h2>Before the data</h2>
@@ -312,6 +342,7 @@ format:
     </div>
   </section>
 
+  <div id="contact">
   <section class="portfolio-section more-doors" aria-label="More of my work elsewhere">
     <a class="more-door reveal" href="https://desertdatalabs.com/" target="_blank" rel="noopener"><small>Desert Data Labs</small><b>My data studio</b><span>Offline field apps, GIS pipelines, and custom dashboards, with case studies and pricing.</span><i aria-hidden="true">↗</i></a>
     <a class="more-door reveal" href="https://tgilbert14.github.io/" target="_blank" rel="noopener"><small>GIS portfolio</small><b>Maps and spatial work</b><span>QGIS, PostGIS, Python, and a Leaflet web map of Tucson by bike, from GIST 604B.</span><i aria-hidden="true">↗</i></a>
@@ -323,7 +354,39 @@ format:
     <p>That is probably more interesting than a normal contact form.</p>
     <div class="portfolio-actions"><a class="tg-btn tg-btn-primary" href="mailto:tsgilbert@arizona.edu">Tell me about it</a><a class="tg-btn tg-btn-ghost" href="https://github.com/tgilbert14" target="_blank" rel="noopener">Browse the code ↗</a></div>
   </section>
+  </div>
+  </div>
 </div>
+<script>
+(function(){
+  var root=document.querySelector('.portfolio-home--bold'); if(!root) return;
+  var bar=root.querySelector('[data-bold-filter]'), live=root.querySelector('[data-filter-live]');
+  var cards=[].slice.call(root.querySelectorAll('.bold-work .pcard:not(.pcard--doors), .bold-work .app-card'));
+  var groups=[].slice.call(root.querySelectorAll('.bold-group'));
+  function apply(f){
+    var n=0;
+    cards.forEach(function(c){
+      var g=c.closest('.bold-group').getAttribute('data-group');
+      var on=f==='all'||f===g||(f==='open'&&c.hasAttribute('data-open'));
+      c.hidden=!on; if(on){n++; c.classList.add('is-visible');}
+    });
+    groups.forEach(function(g){
+      var any=g.querySelector('.pcard:not(.pcard--doors):not([hidden]), .app-card:not([hidden])');
+      g.hidden=!any; var d=g.querySelector('.pcard--doors'); if(d) d.hidden=(f!=='all'&&f!=='web');
+    });
+    [].forEach.call(bar.querySelectorAll('button'),function(b){var a=b.getAttribute('data-filter')===f;b.classList.toggle('is-active',a);b.setAttribute('aria-pressed',String(a));});
+    if(live) live.textContent=n+' projects shown';
+  }
+  bar.addEventListener('click',function(e){var b=e.target.closest('button[data-filter]'); if(b) apply(b.getAttribute('data-filter'));});
+  [].forEach.call(root.querySelectorAll('[data-filter-go]'),function(a){a.addEventListener('click',function(){apply(a.getAttribute('data-filter-go'));});});
+  var t=root.querySelector('[data-bold-theme]'); if(t) t.addEventListener('click',function(){if(window.quartoToggleColorScheme) window.quartoToggleColorScheme();});
+  var links=[].slice.call(root.querySelectorAll('[data-spy]'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting) links.forEach(function(l){var a=l.getAttribute('data-spy')===e.target.id;l.classList.toggle('is-current',a); if(a) l.setAttribute('aria-current','true'); else l.removeAttribute('aria-current');});});},{rootMargin:'-30% 0px -60% 0px'});
+    links.forEach(function(l){var el=document.getElementById(l.getAttribute('data-spy')); if(el) io.observe(el);});
+  }
+})();
+</script>
 <script src="revamp.js" defer></script>
 <script src="assets/creative/field-desk.js" defer></script>
 <script src="assets/creative/app-instruments.js" defer></script>
