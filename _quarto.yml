@@ -66,5 +66,6 @@ format:
       - revamp.css
       - clean.css
       - bold.css
+      - home-focus.css
     toc: true
     include-after-body: _foot.html
