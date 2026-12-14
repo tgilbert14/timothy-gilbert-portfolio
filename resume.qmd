@@ -5,21 +5,53 @@ format: html
 
 ::: {.reveal}
 
+### *Research Analyst 2*
+
+**Pima Community College -- Office of Strategy, Analytics and Research \| Tucson, AZ**
+
+*Oct 2026--Present / Full-Time*
+
+-   Build reports and run analyses on enrollment, student success and other institutional metrics using SAP BusinessObjects Web Intelligence (WebI), Banner and the College's data warehouse
+
+-   Extract, clean and transform data from the warehouse and enterprise systems using SQL, R, Python and Excel
+
+-   Answer ad hoc data requests from departments across the College, including enrollment, completion and student success figures
+
+-   Prepare federal and state-mandated reports in line with their reporting requirements
+
+-   Build and maintain dashboards and recurring reports for College leadership, administrators and committees
+
+-   Pull labor-market data from Lightcast to answer requests as they come in
+
+-   Help run college-wide surveys
+
+:::
+
+------------------------------------------------------------------------
+
+::: {.reveal}
+
 ### *Founder & Lead Developer*
 
 **Desert Data Labs LLC \| Tucson, AZ**
 
 *2025--Present / Owner*
 
--   Founded an Arizona LLC delivering custom dashboards, databases, and data pipelines for small businesses, nonprofits, and research teams without in-house software support
+-   Founded an Arizona LLC that builds private data hubs, offline field apps and reports for conservancies, land managers and research teams
 
--   Design and build production R Shiny applications, SQL databases (Azure SQL, PostgreSQL, SQL Server, SQLite), and ETL/integration pipelines with embedded QA/QC
+-   Designed, built and operate a private data hub for the McDowell Sonoran Conservancy: a weekly read-only refresh from ArcGIS Survey123 and Field Maps into Azure SQL, automated data checks, and three staff workspaces (desert tortoise, invasive plants, restoration) with worklists, maps, summaries and downloads
 
--   Developing EcoPlot Mobile, an offline-capable field-data collection web app (PWA) on Azure (Static Web Apps + managed SQL), as a modern successor to legacy desktop field tools
+-   Run the hub on Azure (App Service, Azure SQL, Entra ID sign-in, managed identities) with role-based access, export rules that protect sensitive-species locations, versioned releases and automated tests on every change
 
--   Build and maintain the company marketing site in Quarto with automated CI/CD deployment via GitHub Actions
+-   Built Sideoats, an offline field-data collection web app (PWA) on Azure for plant frequency, line-point intercept, bird point counts and small-mammal trapping, with one database per organization
 
--   Established the service catalog, fixed-scope SOW process, hosting/maintenance tiers, and a sliding-scale “Mission Pricing” program providing reduced-rate and pro bono data infrastructure to under-resourced ecology and conservation labs
+-   Built and maintain ten open R Shiny explorers for National Ecological Observatory Network (NEON) data, with automatic monthly data refreshes, data-quality flags and downloads; code public on GitHub
+
+-   Scope, price and deliver projects under fixed-price statements of work, with hosting and maintenance plans and reduced rates for conservation and nonprofit work
+
+-   Use AI coding tools (Claude, Codex) in day-to-day development, with automated tests and a review of every change before release
+
+-   Tools: R, Shiny, SQL (Azure SQL, SQL Server, PostgreSQL, SQLite), Python, TypeScript, Azure, GitHub Actions
 
 :::
 
@@ -31,7 +63,7 @@ format: html
 
 **University of Arizona -- VGS Project \| Tucson, AZ**
 
-*March 2022--Present / Promoted to Analyst III in Nov of 2022 / Full-Time*
+*March 2022--Sept 2026 / Promoted to Analyst III in Nov of 2022 / Full-Time*
 
 -   Developed and deployed R Shiny applications for research data workflows, including data ingestion, management, manipulation, quality assurance, and interactive visualizations
 
@@ -80,6 +112,9 @@ format: html
 ## Education
 
 -   **University of Arizona**\
+    *M.S. Data Science (expected May 2027)*
+
+-   **University of Arizona**\
     *B.S. Natural Resources: Wildlife Conservation & Management (May 2017)*
 
 :::
@@ -90,7 +125,7 @@ format: html
 
 ## References
 
-*Available upon request or view at the bottom of the Résumé/CV PDF.*
+*Available upon request.*
 
 :::
 
