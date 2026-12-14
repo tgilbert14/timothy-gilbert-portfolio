@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+  The link preview picture (assets/og-card.jpg), 1200 x 630.
+  It is the home page's hero as a card: the same headline and colours,
+  with real pictures of the work (the field app, a figure from the
+  Small Mammal Tracker, the 27 Miles poster).
+  To remake it: open this file in a browser window sized 1200 x 630 and
+  save a screenshot as assets/og-card.jpg. Give the file a new name when
+  the picture changes, and update "image:" in index.qmd, because chat apps
+  keep the old picture for as long as the address stays the same.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; color: #f8f7f1;
+    font-family: -apple-system, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background:
+      radial-gradient(620px 420px at 96% 0%, rgba(151, 144, 255, 0.34), transparent 65%),
+      radial-gradient(560px 420px at 62% 110%, rgba(116, 239, 215, 0.16), transparent 62%),
+      radial-gradient(480px 360px at 0% 0%, rgba(255, 166, 74, 0.10), transparent 60%),
+      #070b1d;
+  }
+  body::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px); background-size: 42px 42px; }
+  .who { position: absolute; left: 60px; top: 50px; display: flex; align-items: center; gap: 18px; }
+  .who img { width: 76px; height: 76px; border-radius: 20px; object-fit: cover; border: 2px solid rgba(116, 239, 215, 0.6); box-shadow: 0 0 26px rgba(116, 239, 215, 0.3); }
+  .who strong { display: block; font-size: 30px; font-weight: 750; letter-spacing: -0.03em; }
+  .who span { display: block; margin-top: 5px; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: #74efd7; }
+  h1 { position: absolute; left: 58px; top: 172px; width: 540px; font-size: 72px; line-height: 0.98; font-weight: 790; letter-spacing: -0.07em; }
+  h1 em { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-style: italic; letter-spacing: -0.04em; color: #ffa64a; text-shadow: 0 0 34px rgba(255, 166, 74, 0.35); }
+  .tags { position: absolute; left: 60px; bottom: 52px; display: flex; gap: 12px; }
+  .tags span { padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(116, 239, 215, 0.45); background: rgba(116, 239, 215, 0.08); color: #74efd7; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .tags span:nth-child(2) { border-color: rgba(255, 166, 74, 0.5); background: rgba(255, 166, 74, 0.08); color: #ffa64a; }
+  .tags span:nth-child(3) { border-color: rgba(151, 144, 255, 0.55); background: rgba(151, 144, 255, 0.1); color: #b9b4ff; }
+  .card { position: absolute; overflow: hidden; border-radius: 18px; box-shadow: 0 30px 60px -18px rgba(0, 0, 0, 0.75); }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0 50%; }
+  .poster { right: 50px; top: 40px; width: 430px; height: 250px; transform: rotate(3deg); border: 2px solid rgba(255, 211, 108, 0.65); }
+  .fig { right: 196px; top: 330px; width: 372px; height: 150px; transform: rotate(-2.5deg); background: #fffdf6; padding: 10px 12px; border: 2px solid rgba(116, 239, 215, 0.7); }
+  .fig img { object-fit: cover; object-position: 0 50%; }
+  .phone { right: 56px; top: 232px; width: 168px; height: 365px; border-radius: 26px; border: 5px solid #0d1330; outline: 2px solid rgba(151, 144, 255, 0.8); transform: rotate(4deg); box-shadow: 0 30px 60px -14px rgba(0, 0, 0, 0.85), 0 0 40px rgba(151, 144, 255, 0.35); }
+</style>
+</head>
+<body>
+  <div class="who"><img src="../assets/tim_gc.jpg" alt="" /><div><strong>Tim Gilbert</strong><span>Tucson, Arizona</span></div></div>
+  <h1>Apps for ecologists, sports fans &amp; <em>nerds.</em></h1>
+  <div class="tags"><span>Field apps</span><span>Data hubs</span><span>Odd little worlds</span></div>
+  <div class="card poster"><img src="../assets/creative/27-miles.jpg" alt="" /></div>
+  <div class="card fig"><img src="../assets/home/mam-violin.png" alt="" /></div>
+  <div class="card phone"><img src="../assets/home/so-mammals.webp" alt="" /></div>
+</body>
+</html>
