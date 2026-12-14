@@ -2,7 +2,7 @@
 title: ""
 pagetitle: "Tim Gilbert — Ecologist, Data Scientist & Creative Developer"
 description: "R Shiny apps, ecological data systems, sports analytics, and interactive web experiments by Tim Gilbert."
-image: assets/og.jpg
+image: assets/og-card.jpg
 format:
   html:
     toc: false
