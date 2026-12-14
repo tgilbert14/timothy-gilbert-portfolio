@@ -88,7 +88,7 @@
     "href": "resume.html",
     "title": "Résumé/CV",
     "section": "",
-    "text": "Desert Data Labs LLC | Tucson, AZ\n2025–Present / Owner\n\nFounded an Arizona LLC delivering custom dashboards, databases, and data pipelines for small businesses, nonprofits, and research teams without in-house software support\nDesign and build production R Shiny applications, SQL databases (Azure SQL, PostgreSQL, SQL Server, SQLite), and ETL/integration pipelines with embedded QA/QC\nDeveloping EcoPlot Mobile, an offline-capable field-data collection web app (PWA) on Azure (Static Web Apps + managed SQL), as a modern successor to legacy desktop field tools\nBuild and maintain the company marketing site in Quarto with automated CI/CD deployment via GitHub Actions\nEstablished the service catalog, fixed-scope SOW process, hosting/maintenance tiers, and a sliding-scale “Mission Pricing” program providing reduced-rate and pro bono data infrastructure to under-resourced ecology and conservation labs"
+    "text": "Pima Community College – Office of Strategy, Analytics and Research | Tucson, AZ\nOct 2026–Present / Full-Time\n\nBuild reports and run analyses on enrollment, student success and other institutional metrics using SAP BusinessObjects Web Intelligence (WebI), Banner and the College’s data warehouse\nExtract, clean and transform data from the warehouse and enterprise systems using SQL, R, Python and Excel\nAnswer ad hoc data requests from departments across the College, including enrollment, completion and student success figures\nPrepare federal and state-mandated reports in line with their reporting requirements\nBuild and maintain dashboards and recurring reports for College leadership, administrators and committees\nPull labor-market data from Lightcast to answer requests as they come in\nHelp run college-wide surveys"
   },
   {
     "objectID": "resume.html#programming-projects",
@@ -102,14 +102,14 @@
     "href": "resume.html#education",
     "title": "Résumé/CV",
     "section": "Education",
-    "text": "Education\n\nUniversity of Arizona\nB.S. Natural Resources: Wildlife Conservation & Management (May 2017)"
+    "text": "Education\n\nUniversity of Arizona\nM.S. Data Science (expected May 2027)\nUniversity of Arizona\nB.S. Natural Resources: Wildlife Conservation & Management (May 2017)"
   },
   {
     "objectID": "resume.html#references",
     "href": "resume.html#references",
     "title": "Résumé/CV",
     "section": "References",
-    "text": "References\nAvailable upon request or view at the bottom of the Résumé/CV PDF."
+    "text": "References\nAvailable upon request."
   },
   {
     "objectID": "field-notes.html",
