@@ -15,10 +15,10 @@ Other Projects...
 
 ## *VGSLite*
 
-An R-based helper application (.exe installer) built to support VGS 5 Desktop on Windows — written in R and packaged with Electron.
+A Windows app for people who use VGS 5 Desktop. It finds and fixes common problems in the VGS database on your computer, shows the data in charts and maps, and downloads reports from the VGS portal. Built with R and Electron.
 
--   **Code:** [GitHub (Private)](https://github.com/tgilbert14/VGSLite "Please contact me if you would like to view source code")
--   **Live App:** Local-only
+-   **Download:** [VGSLite 3.1.0 for Windows (.exe, 174 MB)](https://github.com/tgilbert14/timothy-gilbert-portfolio/releases/download/vgslite-3.1.0/VGSLite-Setup-3.1.0-x64.exe)
+-   **Code:** Private. Contact me if you would like to see it.
 
 ![](assets/VGSLite.png){.lightboxable}
 
@@ -27,31 +27,37 @@ An R-based helper application (.exe installer) built to support VGS 5 Desktop on
 
 **⭆ Installation Guide**
 
-1.  Download the latest release from [VGSLite](https://github.com/tgilbert14/VGSLite/releases/tag/VGSLite).
-2.  Unzip the folder and run **VGSLite Setup.exe**.
-3.  You may have to click "[*more info*]{.underline}" to install, as the app is not code-certified.
+You need Windows 10 or 11 (64-bit) and VGS 5 Desktop.
+
+1.  Open VGS 5 once, sync your data, and close it.
+2.  Download **VGSLite-Setup-3.1.0-x64.exe** with the link above and run it.
+3.  The app is not code-signed, so Windows may show a warning. To check your copy first, compare its SHA-256 with the one below, then choose "[*More info*]{.underline}" and "[*Run anyway*]{.underline}".
+
+`a375c4340aa64d337afb171478a1c9ecc964929f56bd0078dc74cae545ca23ef`
 
 **⭆ Features**
 
-✅ **Clean Database:** Cleans up orphan data links that may exist to help prevent corrupt data. Often used before "Empty Tombstone" to troubleshoot sync issues.
+✅ **Check the data:** Lists likely entry mistakes, such as a transect entered twice, a visit without records, or a mistyped plant code.
 
-✅ **Convert database to Local:** Moves cloud data into local folders. Not recommended unless you plan on only collecting data locally.
+✅ **Data Explorer:** Charts, maps and tables for frequency sites. It only reads the data.
 
-✅ **Delete Unassigned data:** Deletes all data and sites inside the "Unassigned" bin at once instead of going through each event.
+✅ **Fix plant codes:** Changes a code, merges plants entered twice, and matches field codes.
 
-✅ **Empty Tombstone:** Clears the deletion cache, often used to troubleshoot sync issues.
+✅ **Move a visit to another site:** For a visit that was entered at the wrong site.
 
-✅ **Move Event:** Lets the user move a single event from one site to another — handy when an event was put on the wrong site. This WILL NOT UPDATE SYNC STATE (i.e., cloud-to-local or local-to-cloud).
+✅ **Clean up:** Removes leftovers, clears the deletion list, and deletes sites that are in no folder.
+
+✅ **Reports:** Downloads portal reports for one site or a list of sites. This needs a VGS account.
+
+✅ **Go back to a backup:** Every change starts with a backup, so it can be undone.
 
 **⭆ Usage**
 
-✅ Select a task from the drop-down (e.g., "Move Event").
+✅ Close VGS 5. VGSLite does not change data while it is open.
 
-✅ Follow the prompts (e.g., select the site to move from, the site to move to, and the date of the event, then confirm).
+✅ Choose a task on the home screen and look at the preview of what would change.
 
-✅ Click through the confirmation pop-ups to see what is being done.
-
-✅ Close VGS 5 if it is open, then reopen it to confirm the changes.
+✅ Confirm the change, then open VGS 5 to see the result.
 
 </details>
 

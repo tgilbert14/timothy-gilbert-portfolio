@@ -328,10 +328,10 @@ ul.task-list li input[type="checkbox"] {
 <hr>
 <section id="vgslite" class="level2 reveal">
 <h2 class="anchored" data-anchor-id="vgslite"><em>VGSLite</em></h2>
-<p>An R-based helper application (.exe installer) built to support VGS 5 Desktop on Windows — written in R and packaged with Electron.</p>
+<p>A Windows app for people who use VGS 5 Desktop. It finds and fixes common problems in the VGS database on your computer, shows the data in charts and maps, and downloads reports from the VGS portal. Built with R and Electron.</p>
 <ul>
-<li><strong>Code:</strong> <a href="https://github.com/tgilbert14/VGSLite" title="Please contact me if you would like to view source code">GitHub (Private)</a></li>
-<li><strong>Live App:</strong> Local-only</li>
+<li><strong>Download:</strong> <a href="https://github.com/tgilbert14/timothy-gilbert-portfolio/releases/download/vgslite-3.1.0/VGSLite-Setup-3.1.0-x64.exe">VGSLite 3.1.0 for Windows (.exe, 174 MB)</a></li>
+<li><strong>Code:</strong> Private. Contact me if you would like to see it.</li>
 </ul>
 <p><img src="assets/VGSLite.png" class="lightboxable img-fluid"></p>
 <details class="proj-more">
@@ -339,22 +339,25 @@ ul.task-list li input[type="checkbox"] {
 Install guide, features &amp; usage
 </summary>
 <p><strong>⭆ Installation Guide</strong></p>
+<p>You need Windows 10 or 11 (64-bit) and VGS 5 Desktop.</p>
 <ol type="1">
-<li>Download the latest release from <a href="https://github.com/tgilbert14/VGSLite/releases/tag/VGSLite">VGSLite</a>.</li>
-<li>Unzip the folder and run <strong>VGSLite Setup.exe</strong>.</li>
-<li>You may have to click “<u><em>more info</em></u>” to install, as the app is not code-certified.</li>
+<li>Open VGS 5 once, sync your data, and close it.</li>
+<li>Download <strong>VGSLite-Setup-3.1.0-x64.exe</strong> with the link above and run it.</li>
+<li>The app is not code-signed, so Windows may show a warning. To check your copy first, compare its SHA-256 with the one below, then choose “<u><em>More info</em></u>” and “<u><em>Run anyway</em></u>”.</li>
 </ol>
+<p><code>a375c4340aa64d337afb171478a1c9ecc964929f56bd0078dc74cae545ca23ef</code></p>
 <p><strong>⭆ Features</strong></p>
-<p>✅ <strong>Clean Database:</strong> Cleans up orphan data links that may exist to help prevent corrupt data. Often used before “Empty Tombstone” to troubleshoot sync issues.</p>
-<p>✅ <strong>Convert database to Local:</strong> Moves cloud data into local folders. Not recommended unless you plan on only collecting data locally.</p>
-<p>✅ <strong>Delete Unassigned data:</strong> Deletes all data and sites inside the “Unassigned” bin at once instead of going through each event.</p>
-<p>✅ <strong>Empty Tombstone:</strong> Clears the deletion cache, often used to troubleshoot sync issues.</p>
-<p>✅ <strong>Move Event:</strong> Lets the user move a single event from one site to another — handy when an event was put on the wrong site. This WILL NOT UPDATE SYNC STATE (i.e., cloud-to-local or local-to-cloud).</p>
+<p>✅ <strong>Check the data:</strong> Lists likely entry mistakes, such as a transect entered twice, a visit without records, or a mistyped plant code.</p>
+<p>✅ <strong>Data Explorer:</strong> Charts, maps and tables for frequency sites. It only reads the data.</p>
+<p>✅ <strong>Fix plant codes:</strong> Changes a code, merges plants entered twice, and matches field codes.</p>
+<p>✅ <strong>Move a visit to another site:</strong> For a visit that was entered at the wrong site.</p>
+<p>✅ <strong>Clean up:</strong> Removes leftovers, clears the deletion list, and deletes sites that are in no folder.</p>
+<p>✅ <strong>Reports:</strong> Downloads portal reports for one site or a list of sites. This needs a VGS account.</p>
+<p>✅ <strong>Go back to a backup:</strong> Every change starts with a backup, so it can be undone.</p>
 <p><strong>⭆ Usage</strong></p>
-<p>✅ Select a task from the drop-down (e.g., “Move Event”).</p>
-<p>✅ Follow the prompts (e.g., select the site to move from, the site to move to, and the date of the event, then confirm).</p>
-<p>✅ Click through the confirmation pop-ups to see what is being done.</p>
-<p>✅ Close VGS 5 if it is open, then reopen it to confirm the changes.</p>
+<p>✅ Close VGS 5. VGSLite does not change data while it is open.</p>
+<p>✅ Choose a task on the home screen and look at the preview of what would change.</p>
+<p>✅ Confirm the change, then open VGS 5 to see the result.</p>
 </details>
 </section>
 <hr>
