@@ -505,8 +505,8 @@ const A = 'assets/', WORK = [
   ['Power-4 Girth Index','Every roster, by size, by position, and by where the talent came from.','https://girthindex.desertdatalab.com/',A+'arizona-football-war-room-3-3-5-2023-2026-pinned.png','Sports data product'],
   ['Small Mammal Tracker','Pick one of 46 NEON field sites and meet everything trapped there.','https://tgilbert14.github.io/NEON-Small-Mammal-Tracker-App/',A+'mam1.png','Ecological analytics'],
   ['Plants in Movies','Movie worlds, explored through real plant records.','https://019ecc91-3c6c-bee2-f824-0ea23fc60ac6.share.connect.posit.cloud/',A+'plants-in-movies-botanical-v2.webp','Data storytelling'],
-  ['Living X-Ray','Peel back a Santa Rita research plot.','https://desertdatalabs.com/experiences/living-x-ray/',A+'creative/living-xray-runtime-20261002-r1.webp','NEON field records'],
-  ['Two Futures','What changes when you dig one basin?','https://desertdatalabs.com/experiences/two-futures/',A+'creative/two-futures-runtime-20261002-r1.webp','Storm Table model'],
+  ['Living X-Ray','Fall through the desert floor to the roots of 179 real plants.','https://desertdatalabs.com/experiences/living-x-ray/',A+'creative/living-xray-20261222.webp','X-ray lens'],
+  ['Two Futures','Shape one side of a desert wash, flood both, and see what blooms.','https://desertdatalabs.com/experiences/two-futures/',A+'creative/two-futures-20261222.webp','Live flood'],
   ['The Long Saturday','One desert day, from first light to kickoff.','https://tgilbert14.github.io/old-pueblo/',A+'creative/long-saturday.webp','Scroll + sound'],
   ['27 Miles to Canada','Drive from saguaros to snow in twenty-seven miles.','https://tgilbert14.github.io/ddl-27-miles/',A+'creative/27-miles.jpg','Procedural Canvas'],
   ['The Orrery','Eleven worlds keep time around one dead ship.','https://tgilbert14.github.io/ddl-orrery/',A+'creative/orrery.jpg','Procedural world'],
@@ -520,8 +520,8 @@ const MORE = {
   'Power-4 Girth Index': ['Compare how all 67 ACC, Big Ten, Big 12, and SEC programs build football and basketball rosters: body maps, position profiles, where the high-school talent actually comes from, and whether recruiting strength turns into wins. Yes, the name is intentional.', [[67,'programs']], 'Open app ↗'],
   'Small Mammal Tracker': ['National trapping records turned into animal histories, home ranges, diversity profiles, and a Hall of Fame for the most-caught animals.', [['178k+','capture records traced to individual animals'],[46,'NEON field sites']], 'Open app ↗'],
   'Plants in Movies': ['Explore Arrakis, Middle-earth and Isla Nublar through real plant records. Compare states, look closer with a specimen lens, and save your finds in a field notebook.', [[3,'movie worlds']], 'Open app ↗'],
-  'Living X-Ray': ['Native NEON terrain, aerial and canopy layers, and 179 tagged plant records. Select a plant to inspect its source measurements and model defaults.', [[179,'tagged plant records'],[1,'m native terrain']], 'Explore the plot ↗'],
-  'Two Futures': ['Run two copies of the actual Storm Table model on one clock. Inspect the first sustained difference and save the paired view, ledgers, and recipe. Time-compressed, uncalibrated exhibit. Not a site forecast.', [], 'Compare the storm ↗'],
+  'Living X-Ray': ['Every tagged plant stands where the survey mapped it. Pick one, hold for rain, or turn the clock to night. The roots are drawn from how each kind usually grows.', [[179,'tagged plants'],[1,'m lidar ground']], 'Fall in ↗'],
+  'Two Futures': ['The same storm hits the same desert wash twice. Leave one side alone and dig the other, then see how much water it keeps. Uncalibrated, not a site forecast.', [], 'Start the storm ↗'],
   'The Long Saturday': ['Film scrubbing, a field-recorded soundscape, and four scroll movements.', [[4,'scroll movements']], 'Enter the story ↗'],
   '27 Miles to Canada': ['Six biotic communities, an elevation model, and a live climate shift.', [[27,'miles'],[6,'biotic communities']], 'Start the climb ↗'],
   'The Orrery': ['Canvas-baked planets, a generative score, shuttle flight, and a hidden sector. The Dust Sea is the first world you can walk.', [[11,'worlds']], 'Walk the Dust Sea ↗', ['Or choose a world from orbit ↗', 'https://tgilbert14.github.io/ddl-orrery/']],
@@ -1465,7 +1465,7 @@ async function main() {
 
   // flags: the storm and the stars each bring a project with them
   const FLAGS = {
-    storm: ['Lightning strikes', 'Two Futures', 'Hold the storm fixed. Change one basin.', 'https://desertdatalabs.com/experiences/two-futures/'],
+    storm: ['Lightning strikes', 'Two Futures', 'What grows if the flood stays a little longer?', 'https://desertdatalabs.com/experiences/two-futures/'],
     night: ['After dark', 'The Orrery', 'Eleven worlds, one shared clock, and a derelict ship.', 'https://tgilbert14.github.io/ddl-orrery/'],
   };
   const flagEl = $('#flag'), flagK = $('#f-k'), flagOff = {}; let flagNow = null, flagTimer = 0;
