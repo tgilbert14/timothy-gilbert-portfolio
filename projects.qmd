@@ -33,7 +33,7 @@ You need Windows 10 or 11 (64-bit) and VGS 5 Desktop.
 2.  Download **VGSLite-Setup-3.1.0-x64.exe** with the link above and run it.
 3.  The app is not code-signed, so Windows may show a warning. To check your copy first, compare its SHA-256 with the one below, then choose "[*More info*]{.underline}" and "[*Run anyway*]{.underline}".
 
-`b274ce3570f1a6783aabb60d27de82d96b6c3a70db6f59782e6eef07598f516c`
+`a375c4340aa64d337afb171478a1c9ecc964929f56bd0078dc74cae545ca23ef`
 
 **⭆ Features**
 
